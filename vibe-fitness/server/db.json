@@ -1,0 +1,768 @@
+{
+  "users": [],
+  "exercises": [
+    {
+      "id": "ex_1",
+      "name": "Treadmill Run",
+      "type": "cardio",
+      "muscle_group": "cardio",
+      "equipment": "treadmill",
+      "description": "Steady state running.",
+      "image": null,
+      "dumbbellCount": 0
+    },
+    {
+      "id": "ex_2",
+      "name": "Elliptical",
+      "type": "cardio",
+      "muscle_group": "cardio",
+      "equipment": "elliptical",
+      "description": "Low impact cardio.",
+      "image": null,
+      "dumbbellCount": 0
+    },
+    {
+      "id": "ex_3",
+      "name": "Goblet Squat",
+      "type": "strength",
+      "muscle_group": "legs",
+      "equipment": "dumbbells",
+      "description": "Hold one dumbbell at chest height, squat deep.",
+      "image": "/assets/ex_goblet.png",
+      "dumbbellCount": 1
+    },
+    {
+      "id": "ex_4",
+      "name": "Dumbbell Lunge",
+      "type": "strength",
+      "muscle_group": "legs",
+      "equipment": "dumbbells",
+      "description": "Hold a dumbbell in each hand, step forward and lower.",
+      "image": "/assets/ex_lunge.png",
+      "dumbbellCount": 2
+    },
+    {
+      "id": "ex_5",
+      "name": "Dumbbell RDL",
+      "type": "strength",
+      "muscle_group": "legs",
+      "equipment": "dumbbells",
+      "description": "Hold dumbbells in front of thighs, hinge at hips.",
+      "image": "/assets/ex_rdl.png",
+      "dumbbellCount": 2
+    },
+    {
+      "id": "ex_6",
+      "name": "Dumbbell Chest Press",
+      "type": "strength",
+      "muscle_group": "chest",
+      "equipment": "dumbbells",
+      "description": "Lie on bench, press dumbbells up from chest.",
+      "image": "/assets/ex_bench.png",
+      "dumbbellCount": 2
+    },
+    {
+      "id": "ex_7",
+      "name": "Dumbbell Shoulder Press",
+      "type": "strength",
+      "muscle_group": "shoulders",
+      "equipment": "dumbbells",
+      "description": "Press dumbbells overhead from shoulder height.",
+      "image": "/assets/ex_press.png",
+      "dumbbellCount": 2
+    },
+    {
+      "id": "ex_8",
+      "name": "Dumbbell Lateral Raise",
+      "type": "strength",
+      "muscle_group": "shoulders",
+      "equipment": "dumbbells",
+      "description": "Raise arms to sides until parallel with ground.",
+      "image": "/assets/ex_raise.png",
+      "dumbbellCount": 2
+    },
+    {
+      "id": "ex_9",
+      "name": "Dumbbell Row",
+      "type": "strength",
+      "muscle_group": "back",
+      "equipment": "dumbbells",
+      "description": "One arm at a time, row dumbbell to hip.",
+      "image": "/assets/ex_row.png",
+      "dumbbellCount": 1
+    },
+    {
+      "id": "ex_10",
+      "name": "Bicep Curl",
+      "type": "strength",
+      "muscle_group": "arms",
+      "equipment": "dumbbells",
+      "description": "Curl dumbbells toward shoulders.",
+      "image": "/assets/ex_curl.png",
+      "dumbbellCount": 2
+    },
+    {
+      "id": "ex_11",
+      "name": "Plank",
+      "type": "timed",
+      "muscle_group": "core",
+      "equipment": "bodyweight",
+      "description": "Hold pushup position on elbows. Keep core tight.",
+      "image": "/assets/ex_plank.png",
+      "dumbbellCount": 0
+    }
+  ],
+  "workouts": [],
+  "logs": [
+    {
+      "id": 1765077891117,
+      "type": "weight",
+      "value": 204,
+      "date": "2025-12-07T03:24:51.453Z"
+    },
+    {
+      "id": 1765077903753,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Plank",
+      "exerciseName": "Plank",
+      "date": "2025-12-07T03:25:04.097Z",
+      "type": "set_log",
+      "weight": 0,
+      "reps": 0,
+      "duration": 0,
+      "setNumber": 1,
+      "totalSets": 3
+    },
+    {
+      "id": 1765077906753,
+      "date": "2025-12-07T03:25:06.753Z",
+      "type": "workout_complete",
+      "value": "2025-12-06",
+      "isPartial": true,
+      "exercisesCompleted": 0,
+      "totalExercises": 5
+    },
+    {
+      "id": 1765077946706,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Jumping Jacks",
+      "exerciseName": "Jumping Jacks",
+      "date": "2025-12-07T03:25:47.000Z",
+      "type": "set_log",
+      "weight": 0,
+      "reps": 0,
+      "duration": 0,
+      "setNumber": 1,
+      "totalSets": 1
+    },
+    {
+      "id": 1765077947658,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Chest Press",
+      "exerciseName": "Dumbbell Chest Press",
+      "date": "2025-12-07T03:25:47.976Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 8,
+      "duration": 0,
+      "setNumber": 1,
+      "totalSets": 4
+    },
+    {
+      "id": 1765077947818,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Chest Press",
+      "exerciseName": "Dumbbell Chest Press",
+      "date": "2025-12-07T03:25:48.179Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 8,
+      "duration": 0,
+      "setNumber": 2,
+      "totalSets": 4
+    },
+    {
+      "id": 1765077947989,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Chest Press",
+      "exerciseName": "Dumbbell Chest Press",
+      "date": "2025-12-07T03:25:48.350Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 8,
+      "duration": 0,
+      "setNumber": 3,
+      "totalSets": 4
+    },
+    {
+      "id": 1765077948152,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Chest Press",
+      "exerciseName": "Dumbbell Chest Press",
+      "date": "2025-12-07T03:25:48.515Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 8,
+      "duration": 0,
+      "setNumber": 4,
+      "totalSets": 4
+    },
+    {
+      "id": 1765077951288,
+      "date": "2025-12-07T03:25:51.288Z",
+      "type": "workout_complete",
+      "value": "2025-12-06",
+      "isPartial": true,
+      "exercisesCompleted": 2,
+      "totalExercises": 5
+    },
+    {
+      "id": 1765077973996,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Jumping Jacks",
+      "exerciseName": "Jumping Jacks",
+      "date": "2025-12-07T03:26:14.341Z",
+      "type": "set_log",
+      "weight": 0,
+      "reps": 0,
+      "duration": 0,
+      "setNumber": 1,
+      "totalSets": 1
+    },
+    {
+      "id": 1765077974923,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Chest Press",
+      "exerciseName": "Dumbbell Chest Press",
+      "date": "2025-12-07T03:26:15.234Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 8,
+      "duration": 0,
+      "setNumber": 1,
+      "totalSets": 4
+    },
+    {
+      "id": 1765077975212,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Chest Press",
+      "exerciseName": "Dumbbell Chest Press",
+      "date": "2025-12-07T03:26:15.573Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 8,
+      "duration": 0,
+      "setNumber": 2,
+      "totalSets": 4
+    },
+    {
+      "id": 1765077975710,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Chest Press",
+      "exerciseName": "Dumbbell Chest Press",
+      "date": "2025-12-07T03:26:16.072Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 8,
+      "duration": 0,
+      "setNumber": 3,
+      "totalSets": 4
+    },
+    {
+      "id": 1765077976502,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Chest Press",
+      "exerciseName": "Dumbbell Chest Press",
+      "date": "2025-12-07T03:26:16.822Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 8,
+      "duration": 0,
+      "setNumber": 4,
+      "totalSets": 4
+    },
+    {
+      "id": 1765077979970,
+      "date": "2025-12-07T03:26:19.970Z",
+      "type": "workout_complete",
+      "value": "2025-12-06",
+      "isPartial": true,
+      "exercisesCompleted": 2,
+      "totalExercises": 5
+    },
+    {
+      "id": 1765078012059,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Jumping Jacks",
+      "exerciseName": "Jumping Jacks",
+      "date": "2025-12-07T03:26:52.388Z",
+      "type": "set_log",
+      "weight": 0,
+      "reps": 0,
+      "duration": 0,
+      "setNumber": 1,
+      "totalSets": 1
+    },
+    {
+      "id": 1765078036988,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Chest Press",
+      "exerciseName": "Dumbbell Chest Press",
+      "date": "2025-12-07T03:27:17.328Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 8,
+      "duration": 0,
+      "setNumber": 1,
+      "totalSets": 4
+    },
+    {
+      "id": 1765078037572,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Chest Press",
+      "exerciseName": "Dumbbell Chest Press",
+      "date": "2025-12-07T03:27:17.933Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 8,
+      "duration": 0,
+      "setNumber": 2,
+      "totalSets": 4
+    },
+    {
+      "id": 1765078038472,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Chest Press",
+      "exerciseName": "Dumbbell Chest Press",
+      "date": "2025-12-07T03:27:18.788Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 8,
+      "duration": 0,
+      "setNumber": 3,
+      "totalSets": 4
+    },
+    {
+      "id": 1765078041357,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Chest Press",
+      "exerciseName": "Dumbbell Chest Press",
+      "date": "2025-12-07T03:27:21.673Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 8,
+      "duration": 0,
+      "setNumber": 4,
+      "totalSets": 4
+    },
+    {
+      "id": 1765078059529,
+      "date": "2025-12-07T03:27:39.529Z",
+      "type": "workout_complete",
+      "value": "2025-12-06",
+      "isPartial": true,
+      "exercisesCompleted": 2,
+      "totalExercises": 5
+    },
+    {
+      "id": 1765079105131,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Shoulder Press",
+      "exerciseName": "Dumbbell Shoulder Press",
+      "date": "2025-12-07T03:45:06.672Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 10,
+      "duration": 0,
+      "setNumber": 1,
+      "totalSets": 3
+    },
+    {
+      "id": 1765079106040,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Shoulder Press",
+      "exerciseName": "Dumbbell Shoulder Press",
+      "date": "2025-12-07T03:45:07.656Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 10,
+      "duration": 0,
+      "setNumber": 2,
+      "totalSets": 3
+    },
+    {
+      "id": 1765079107608,
+      "workoutId": "plan-2025-12-06",
+      "exerciseId": "Dumbbell Shoulder Press",
+      "exerciseName": "Dumbbell Shoulder Press",
+      "date": "2025-12-07T03:45:09.222Z",
+      "type": "set_log",
+      "weight": 15,
+      "reps": 10,
+      "duration": 0,
+      "setNumber": 3,
+      "totalSets": 3
+    },
+    {
+      "id": 1765079110456,
+      "date": "2025-12-07T03:45:10.456Z",
+      "type": "workout_complete",
+      "value": "2025-12-06",
+      "isPartial": true,
+      "exercisesCompleted": 1,
+      "totalExercises": 5
+    }
+  ],
+  "weeklyPlan": {
+    "generatedAt": "2025-12-07T03:14:12.515Z",
+    "goal": "build_muscle",
+    "days": [
+      {
+        "date": "2025-12-06",
+        "title": "Push Day",
+        "type": "strength",
+        "purpose": "Build chest and shoulder strength",
+        "status": "completed",
+        "exercises": [
+          {
+            "name": "Jumping Jacks",
+            "type": "warmup",
+            "target": {
+              "duration": 3
+            }
+          },
+          {
+            "name": "Dumbbell Chest Press",
+            "type": "strength",
+            "target": {
+              "sets": 4,
+              "reps": 8,
+              "weight": 15
+            },
+            "image": "/images/dumbbell_chest_press.png"
+          },
+          {
+            "name": "Dumbbell Shoulder Press",
+            "type": "strength",
+            "target": {
+              "sets": 3,
+              "reps": 10,
+              "weight": 15
+            },
+            "image": "/images/dumbbell_shoulder_press.png"
+          },
+          {
+            "name": "Dumbbell Lateral Raise",
+            "type": "strength",
+            "target": {
+              "sets": 3,
+              "reps": 12,
+              "weight": 10
+            },
+            "image": "/images/dumbbell_lateral_raise.png"
+          },
+          {
+            "name": "Plank",
+            "type": "timed",
+            "target": {
+              "duration": 45,
+              "sets": 3
+            },
+            "image": "/images/plank.png"
+          }
+        ],
+        "completionType": "partial",
+        "exercisesCompleted": 1
+      },
+      {
+        "date": "2025-12-07",
+        "title": "Leg Day",
+        "type": "strength",
+        "purpose": "Build leg strength and posterior chain",
+        "status": "pending",
+        "exercises": [
+          {
+            "name": "Jumping Jacks",
+            "type": "warmup",
+            "target": {
+              "duration": 3
+            }
+          },
+          {
+            "name": "Goblet Squat",
+            "type": "strength",
+            "target": {
+              "sets": 4,
+              "reps": 10,
+              "weight": 15
+            },
+            "image": "/images/goblet_squat.png"
+          },
+          {
+            "name": "Dumbbell Lunge",
+            "type": "strength",
+            "target": {
+              "sets": 3,
+              "reps": 10,
+              "weight": 15
+            },
+            "image": "/images/dumbbell_lunge.png"
+          },
+          {
+            "name": "Dumbbell RDL",
+            "type": "strength",
+            "target": {
+              "sets": 3,
+              "reps": 10,
+              "weight": 15
+            },
+            "image": "/images/dumbbell_rdl.png"
+          },
+          {
+            "name": "Plank",
+            "type": "timed",
+            "target": {
+              "duration": 45,
+              "sets": 3
+            },
+            "image": "/images/plank.png"
+          }
+        ]
+      },
+      {
+        "date": "2025-12-08",
+        "title": "Pull Day",
+        "type": "strength",
+        "purpose": "Build back and biceps",
+        "status": "pending",
+        "exercises": [
+          {
+            "name": "Jumping Jacks",
+            "type": "warmup",
+            "target": {
+              "duration": 3
+            }
+          },
+          {
+            "name": "Dumbbell Row",
+            "type": "strength",
+            "target": {
+              "sets": 4,
+              "reps": 10,
+              "weight": 15
+            },
+            "image": "/images/dumbbell_row.png"
+          },
+          {
+            "name": "Bicep Curl",
+            "type": "strength",
+            "target": {
+              "sets": 3,
+              "reps": 12,
+              "weight": 15
+            },
+            "image": "/images/bicep_curl.png"
+          },
+          {
+            "name": "Dumbbell Lateral Raise",
+            "type": "strength",
+            "target": {
+              "sets": 3,
+              "reps": 12,
+              "weight": 10
+            },
+            "image": "/images/dumbbell_lateral_raise.png"
+          },
+          {
+            "name": "Plank",
+            "type": "timed",
+            "target": {
+              "duration": 45,
+              "sets": 3
+            },
+            "image": "/images/plank.png"
+          }
+        ]
+      },
+      {
+        "date": "2025-12-09",
+        "title": "Rest Day",
+        "type": "rest",
+        "purpose": "Recovery and muscle repair",
+        "status": "pending",
+        "exercises": []
+      },
+      {
+        "date": "2025-12-10",
+        "title": "Push Day (Progressive Overload Week 2)",
+        "type": "strength",
+        "purpose": "Increase chest and shoulder strength (slightly hea",
+        "status": "pending",
+        "exercises": [
+          {
+            "name": "Jumping Jacks",
+            "type": "warmup",
+            "target": {
+              "duration": 3
+            }
+          },
+          {
+            "name": "Dumbbell Chest Press",
+            "type": "strength",
+            "target": {
+              "sets": 4,
+              "reps": 8,
+              "weight": 20
+            },
+            "image": "/images/dumbbell_chest_press.png"
+          },
+          {
+            "name": "Dumbbell Shoulder Press",
+            "type": "strength",
+            "target": {
+              "sets": 3,
+              "reps": 8,
+              "weight": 20
+            },
+            "image": "/images/dumbbell_shoulder_press.png"
+          },
+          {
+            "name": "Dumbbell Lateral Raise",
+            "type": "strength",
+            "target": {
+              "sets": 3,
+              "reps": 12,
+              "weight": 10
+            },
+            "image": "/images/dumbbell_lateral_raise.png"
+          },
+          {
+            "name": "Plank",
+            "type": "timed",
+            "target": {
+              "duration": 50,
+              "sets": 3
+            },
+            "image": "/images/plank.png"
+          }
+        ]
+      },
+      {
+        "date": "2025-12-11",
+        "title": "Leg Day (Progressive Overload Week 2)",
+        "type": "strength",
+        "purpose": "Increase leg strength and load",
+        "status": "pending",
+        "exercises": [
+          {
+            "name": "Jumping Jacks",
+            "type": "warmup",
+            "target": {
+              "duration": 3
+            }
+          },
+          {
+            "name": "Goblet Squat",
+            "type": "strength",
+            "target": {
+              "sets": 4,
+              "reps": 10,
+              "weight": 20
+            },
+            "image": "/images/goblet_squat.png"
+          },
+          {
+            "name": "Dumbbell Lunge",
+            "type": "strength",
+            "target": {
+              "sets": 3,
+              "reps": 10,
+              "weight": 20
+            },
+            "image": "/images/dumbbell_lunge.png"
+          },
+          {
+            "name": "Dumbbell RDL",
+            "type": "strength",
+            "target": {
+              "sets": 3,
+              "reps": 10,
+              "weight": 20
+            },
+            "image": "/images/dumbbell_rdl.png"
+          },
+          {
+            "name": "Plank",
+            "type": "timed",
+            "target": {
+              "duration": 50,
+              "sets": 3
+            },
+            "image": "/images/plank.png"
+          }
+        ]
+      },
+      {
+        "date": "2025-12-12",
+        "title": "Pull Day (Progressive Overload Week 2)",
+        "type": "strength",
+        "purpose": "Increase back and biceps strength",
+        "status": "pending",
+        "exercises": [
+          {
+            "name": "Jumping Jacks",
+            "type": "warmup",
+            "target": {
+              "duration": 3
+            }
+          },
+          {
+            "name": "Dumbbell Row",
+            "type": "strength",
+            "target": {
+              "sets": 4,
+              "reps": 10,
+              "weight": 20
+            },
+            "image": "/images/dumbbell_row.png"
+          },
+          {
+            "name": "Bicep Curl",
+            "type": "strength",
+            "target": {
+              "sets": 3,
+              "reps": 12,
+              "weight": 20
+            },
+            "image": "/images/bicep_curl.png"
+          },
+          {
+            "name": "Dumbbell Lateral Raise",
+            "type": "strength",
+            "target": {
+              "sets": 3,
+              "reps": 12,
+              "weight": 10
+            },
+            "image": "/images/dumbbell_lateral_raise.png"
+          },
+          {
+            "name": "Plank",
+            "type": "timed",
+            "target": {
+              "duration": 50,
+              "sets": 3
+            },
+            "image": "/images/plank.png"
+          }
+        ]
+      }
+    ],
+    "dailyMessage": "Today: Leg Day - 5 exercises targeting Build leg strength and posterior chain. Tomorrow: Pull Day.",
+    "messageDate": "2025-12-07"
+  },
+  "userProfile": {
+    "goal": "build_muscle"
+  },
+  "workoutProgress": {}
+}
